@@ -95,12 +95,12 @@ h2{font-size:22px;margin:22px 0 6px}
 
 <script>
 let products=[
-{name:'Piglet',price:'GH₵70',priceNum:70,desc:'Healthy piglet, 2-3 months. Vaccinated.',img:'https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=800&q=80',tag:'In Stock'},
-{name:'Rabbit',price:'GH₵80',priceNum:80,desc:'Healthy rabbit, good for breeding / meat.',img:'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=800&q=80',tag:'In Stock'},
-{name:'Goat Kid',price:'GH₵100',priceNum:100,desc:'Young goat kid, strong & active.',img:'https://images.unsplash.com/photo-1524024973431-2ad916746881?w=800&q=80',tag:'In Stock'},
-{name:'Sheep',price:'GH₵120',priceNum:120,desc:'Healthy sheep, good for farm / Eid.',img:'https://images.unsplash.com/photo-1484557985045-edf25e08da73?w=800&q=80',tag:'In Stock'},
-{name:'Local Chicken (Layer)',price:'GH₵60',priceNum:60,desc:'Healthy layer, lays eggs daily.',img:'https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800&q=80',tag:'In Stock'},
-{name:'Turkey',price:'GH₵180',priceNum:180,desc:'Big healthy turkey for festive season.',img:'https://images.unsplash.com/photo-1574068468668-a05a11f871da?w=800&q=80',tag:'In Stock'}
+{name:'Piglet',price:'GH₵1400',priceNum:1400,desc:'Healthy piglet, 2-3 months. Vaccinated.',img:'https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=800&q=80',tag:'In Stock'},
+{name:'Rabbit',price:'GH₵400',priceNum:400,desc:'Healthy rabbit, good for breeding / meat.',img:'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=800&q=80',tag:'In Stock'},
+{name:'Goat Kid',price:'GH₵900',priceNum:900,desc:'Young goat kid, strong & active.',img:'https://images.unsplash.com/photo-1524024973431-2ad916746881?w=800&q=80',tag:'In Stock'},
+{name:'Sheep',price:'GH₵850',priceNum:850,desc:'Healthy sheep, good for farm / Eid.',img:'https://images.unsplash.com/photo-1484557985045-edf25e08da73?w=800&q=80',tag:'In Stock'},
+{name:'Local Chicken (Layer)',price:'GH₵280',priceNum:280,desc:'Healthy layer, lays eggs daily.',img:'https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800&q=80',tag:'In Stock'},
+{name:'Turkey',price:'GH₵600',priceNum:600,desc:'Big healthy turkey for festive season.',img:'https://images.unsplash.com/photo-1574068468668-a05a11f871da?w=800&q=80',tag:'In Stock'}
 ];
 function render(){
 let h='';
@@ -112,7 +112,7 @@ document.getElementById('shopList').innerHTML=h;
 }
 render();
 function go(page,el){document.querySelectorAll('.page').forEach(d=>d.classList.remove('show'));document.getElementById('page-'+page).classList.add('show');document.getElementById('checkout').style.display='none';if(el){document.querySelectorAll('.bottom div').forEach(d=>d.classList.remove('active'));el.classList.add('active')}window.scrollTo({top:0,behavior:'smooth'})}
-let currentProduct='Piglet',currentPrice='GH₵70',currentPay='MTN MoMo';
+let currentProduct='Piglet',currentPrice='GH₵1400',currentPay='MTN MoMo';
 function buy(name,price){currentProduct=name;currentPrice=price;document.getElementById('orderName').innerText=name;document.getElementById('orderPrice').innerText=price;document.getElementById('orderTotal').innerText=price;document.getElementById('momoAmount').innerText=price;document.getElementById('telecelAmount').innerText=price;let c=document.getElementById('checkout');c.style.display='block';c.scrollIntoView({behavior:'smooth'})}
 function showPay(id,btn){currentPay=id=='momo'?'MTN MoMo':'Telecel Cash';document.querySelectorAll('.pay-opt').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.pay-details').forEach(d=>d.classList.remove('show'));document.getElementById('pay-'+id).classList.add('show')}
 function copyText(t){navigator.clipboard.writeText(t);alert('Copied: '+t)}
